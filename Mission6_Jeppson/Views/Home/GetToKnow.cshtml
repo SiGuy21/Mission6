@@ -1,0 +1,60 @@
+﻿@{
+    ViewData["Title"] = "Get To Know Joel";
+}
+
+<div class="container mt-5">
+
+    <div class="text-center mb-5">
+        <h1 class="fw-bold">@ViewData["Title"]</h1>
+        <p class="text-muted">A few cool things worth checking out 👇</p>
+    </div>
+
+    <div class="row justify-content-center g-4">
+
+        <!-- QW Comedy -->
+        <div class="col-md-6 col-lg-5">
+            <div class="card shadow-sm h-100 border-0 rounded-4">
+                <div class="card-body text-center p-4">
+                    <h4 class="fw-semibold mb-3">🎤 QW Comedy</h4>
+                    <p class="text-muted">A website I love to visit.</p>
+                    <a href="https://www.qwcomedy.com/"
+                       class="btn btn-dark rounded-3 px-4"
+                       target="_blank">
+                        Visit Website
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bacon Sale -->
+        <div class="col-md-6 col-lg-5">
+            <div class="card shadow-sm h-100 border-0 rounded-4">
+                <div class="card-body text-center p-4">
+                    <h4 class="fw-semibold mb-3">🥓 Bacon Sale</h4>
+                    <p class="text-muted">Another website I enjoy.</p>
+                    <a href="https://baconsale.com/"
+                       class="btn btn-dark rounded-3 px-4"
+                       target="_blank">
+                        Visit Website
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Image Card -->
+        <div class="col-lg-8">
+            <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+                <div class="card-body text-center p-4">
+                    <h4 class="fw-semibold mb-3">📸 Cool Image of My Group</h4>
+                    <a href="https://baconsale.com/" target="_blank">
+                        <img src="~/images/BaconsaleKate.jpg"
+                             alt="Image of group"
+                             class="img-fluid rounded-4 shadow-sm mt-2"
+                             style="max-height: 400px; object-fit: cover;" />
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
